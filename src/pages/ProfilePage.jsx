@@ -20,9 +20,21 @@ export default function UserProfilePage() {
   ]);
 
   const friends = [
-    { id: 1, name: "Ash", img: "https://i.pravatar.cc/40?img=1" },
-    { id: 2, name: "Jack", img: "https://i.pravatar.cc/40?img=2" },
-    { id: 3, name: "Leo", img: "https://i.pravatar.cc/40?img=3" },
+    {
+      id: 1,
+      name: "Ash",
+      img: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=60",
+    },
+    {
+      id: 2,
+      name: "Jack",
+      img: "https://images.unsplash.com/photo-1501973801540-537f08ccae7b?auto=format&fit=crop&w=1200&q=60",
+    },
+    {
+      id: 3,
+      name: "Leo",
+      img: "https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=1200&q=60",
+    },
   ];
 
   return (
@@ -39,7 +51,7 @@ export default function UserProfilePage() {
 
       <Box sx={{ mt: -6, ml: 2, display: "flex", alignItems: "center" }}>
         <Avatar
-          src="https://i.pravatar.cc/100"
+          src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=60"
           sx={{
             width: 100,
             height: 100,

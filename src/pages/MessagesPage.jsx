@@ -26,18 +26,6 @@ export default function MessagesPage() {
     },
   ]);
 
-  const handleSend = () => {
-    if (!selected || message.trim() === "") return;
-    setConversations((prev) =>
-      prev.map((conv) =>
-        conv.id === selected.id
-          ? { ...conv, messages: [...conv.messages, message] }
-          : conv
-      )
-    );
-    setMessage("");
-  };
-
   return (
     <Box sx={{ display: "flex", height: "80vh", p: 2, gap: 2 }}>
       <Box sx={{ width: "30%", border: "1px solid #ddd", borderRadius: 2 }}>
@@ -89,9 +77,7 @@ export default function MessagesPage() {
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
               />
-              <Button variant="contained" onClick={handleSend}>
-                Send
-              </Button>
+              <Button variant="contained">Send</Button>
             </Box>
           </>
         ) : (
